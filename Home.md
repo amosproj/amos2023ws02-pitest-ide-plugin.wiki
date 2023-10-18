@@ -1,4 +1,4 @@
-Welcome to the AMOS-WS23/24 "Pitest IDE Plugin" wiki!
+# Welcome to the AMOS-WS23/24 "Pitest IDE Plugin" wiki!
 
 [PIT (Pitest)](https://pitest.org/) is a popular mutation testing framework for Java / JVM-based languages.
 This project is to develop a plugin for the [IntelliJ](https://www.jetbrains.com/idea/) / [Android Studio (Jetbrains)](https://developer.android.com/studio) IDE so that mutation tests can be conveniently run from within the IDE, similar to the JUnit plugins available for most IDEs.
@@ -9,9 +9,13 @@ Users of the IDE shall be able to
 - Receive results as inline annotations of the code
 - Inspect the results, in particular any surviving mutations
 
-You can find further details about the project in the associated documents:
+You can find further details about the project in the following sections/associated documents.
 
-1. [[Build|Build]]
-2. [[Deploy|Deploy]]
-3. [[Design|Design]]
-4. [[Research|Research]]
+
+## Build
+
+## Deploy
+
+## Design
+
+## Research
