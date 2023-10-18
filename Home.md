@@ -13,9 +13,13 @@ You can find further details about the project in the following sections/associa
 
 
 ## Build
+TODO
 
 ## Deploy
+TODO
 
 ## Design
+TODO
 
 ## Research
+TODO
