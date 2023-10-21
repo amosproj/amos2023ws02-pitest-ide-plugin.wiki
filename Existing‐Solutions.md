@@ -10,3 +10,5 @@ The Mutation Tester seems a good deal more feature rich as it integrates automat
 Both plugins seem to be bundling a static version of Pitest and the pitest-junit5-plugin used for JUnit integration.
 The option of running a preconfigured gradle/maven/... build seems to be missing in both plugins.
 Additionally neither plugin perform any graphical processing of the results inside of the IDE.
+
+Both use open licenses (MIT and Apache 2.0 respectively).
