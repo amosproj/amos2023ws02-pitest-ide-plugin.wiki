@@ -25,4 +25,4 @@ Tests:<br />
 Mutated Code (change + to -):<br /> 
 `def add(a, b): return a - b`<br /> 
 
-Now in this case the Mutant will pass the test and thus survives. We than now we have to improove our tests, for example by adding and econd test case.
+In this case, the mutant will pass the test and survive. We now need to improve our tests, for example by adding a second test case.
