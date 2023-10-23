@@ -26,4 +26,4 @@ Mutated Code (change + to -):<br />
 `def add(a, b): return a - b`<br /> 
 
 In this case, the mutant will pass the test and survive. We now need to improve our tests, for example by adding a second test case:
-`assert add(3, 5) == `
+<br /> `assert add(3, 5) == `<br /> 
