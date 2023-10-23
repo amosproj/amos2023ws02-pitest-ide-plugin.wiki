@@ -14,10 +14,10 @@ If a test suite detects a mutation (i.e., the mutant produces different output o
 **Outcome:** 
 The mutation score is the ratio of killed mutants to the total number of mutants. A higher score indicates a more effective test suite, while surviving mutants highlight areas where testing can improve.
 
-**Example:**  
+**Example:**<br />
  
-Code:   
-`def add(a, b): return a + b`   
+Code:<br />
+`def add(a, b): return a + b`<br />  
 
 Tests:   
 `def test_add1(): assert add(2, 3) == 5  
