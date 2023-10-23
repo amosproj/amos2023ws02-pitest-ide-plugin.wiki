@@ -20,9 +20,10 @@ Code:
 `def add(a, b): return a + b`   
 
 Tests:   
-`def test_add():  
-    assert add(2, 3) == 5  
-    assert add(0, 0) == 0`  
+`def test_add1(): assert add(2, 3) == 5  
+ def test_add2(): assert add(0, 0) == 0`  
 
-Mutated Code (change + to -):
+Mutated Code (change + to -):  
 `def add(a, b): return a - b`
+
+Now in this case the Mutant will 
