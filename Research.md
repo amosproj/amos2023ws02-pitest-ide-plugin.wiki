@@ -26,4 +26,21 @@ Mutated Code (change + to -):<br />
 `def add(a, b): return a - b`<br /> 
 
 In this case, the mutant will pass the test and survive. We now need to improve our tests, for example by adding a second test case:
-<br /> `assert add(3, 5) == `<br /> 
+<br /> `assert add(3, 5) == `<br />
+
+**Challenges**
+For projects with a large code basis mutation testing can take a lot of time and computational resources. In such cases, one might schedule regular mutation testing runs, such as nightly or weekly. Some projects may choose to run mutation tests more frequently on the most critical or frequently changing parts of the codebase. This selective approach ensures that the most important areas are well-covered.
+
+
+
+## The Pitest Framework
+Pitest (formerly known as "PIT") is a widely used open-source mutation testing tool for Java applications. It is highly configurable and provides detailed reports on mutation testing results.
+
+**Features of Pitest:**
+1. Easy Integration: Pitest can be easily integrated into the Java project using build tools like Maven or Gradle.
+2. Mutation Strategies: Pitest supports various mutation strategies, including replacing method calls with no-ops, changing mathematical operations, and more. This is done by bytecode manipulation which makes it one of the fastest mutation testing frameworks.
+3. Parallel Execution: Pitest can run mutations in parallel, which can significantly speed up the testing process.
+4. Detailed Reports: Pitest generates comprehensive HTML and XML reports that provide insights into the mutation testing results, including mutation score, killed/surviving mutants, and test case information.
+5. Mutation Analysis Thresholds: One can configure Pitest to set mutation analysis thresholds, helping to define what level of mutation score is acceptable for the project.
+
+
