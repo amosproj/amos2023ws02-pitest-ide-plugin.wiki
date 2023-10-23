@@ -10,16 +10,3 @@ Users of the IDE shall be able to
 - Inspect the results, in particular any surviving mutations
 
 You can find further details about the project in the following sections/associated documents.
-
-
-## Build
-TODO
-
-## Deploy
-TODO
-
-## Design
-TODO
-
-## Research
-TODO
