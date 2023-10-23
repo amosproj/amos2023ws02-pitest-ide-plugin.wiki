@@ -19,11 +19,10 @@ The mutation score is the ratio of killed mutants to the total number of mutants
 Code:<br />
 `def add(a, b): return a + b`<br />  
 
-Tests:<br />   
-`def test_add1(): assert add(2, 3) == 5`<br /> 
-`def test_add2(): assert add(0, 0) == 0`<br />   
+Tests:<br />
+`def test_add1(): assert add(0, 0) == 0`<br />   
 
 Mutated Code (change + to -):<br /> 
 `def add(a, b): return a - b`<br /> 
 
-Now in this case the Mutant will 
+Now in this case the Mutant will pass the test and thus survives. We than now we have to improove our tests, for example by adding and econd test case.
