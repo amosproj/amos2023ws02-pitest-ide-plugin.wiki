@@ -9,4 +9,4 @@ Users of the IDE shall be able to
 - Receive results as inline annotations of the code
 - Inspect the results, in particular any surviving mutations
 
-You can find further details about the project in the following sections/associated documents.
+You can find further details about the project on the other pages of this wiki.
