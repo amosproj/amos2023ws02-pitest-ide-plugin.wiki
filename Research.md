@@ -17,8 +17,7 @@ The mutation score is the ratio of killed mutants to the total number of mutants
 **Example:**  
  
 Code:   
-`def add(a, b):   
-return a + b`   
+`def add(a, b): return a + b`   
 
 Tests:   
 `def test_add():  
