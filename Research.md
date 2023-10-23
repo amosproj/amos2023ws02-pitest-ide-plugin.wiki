@@ -3,7 +3,7 @@
 Mutation testing is a software testing technique where the source code is intentionally modified (mutated) to create faulty versions (mutants) of the program.
 
 **Purpose:** 
-To evaluate the effectiveness of test suites by determining if they can detect the introduced faults, thereby ensuring high test coverage and identifying weak spots in testing.
+To evaluate the effectiveness of test suites by determining if they can detect the introduced faults, thereby ensuring high test coverage and identifying weak spots in testing. (Testing the Tests)
 
 **Creation of Mutants:** 
 Common mutations include changing arithmetic operators, negating conditions, or deleting lines of code.
