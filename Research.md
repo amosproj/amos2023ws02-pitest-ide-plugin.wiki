@@ -1,6 +1,6 @@
 ## Mutation Testing
 **Definition:** 
-Mutation testing is a software testing technique where the source code is intentionally modified (mutated) to create faulty versions (mutants) of the program.
+Mutation testing is a software testing technique where the source code is intentionally modified (mutated) to create faulty versions (mutants) of the tests of a program.
 
 **Purpose:** 
 To evaluate the effectiveness of test suite by determining if the tests can detect the introduced faults, thereby ensuring high test coverage and identifying weak spots in testing. (Testing the Tests)
@@ -26,7 +26,7 @@ Mutated Code (change + to -):<br />
 `def add(a, b): return a - b`<br /> 
 
 In this case, the mutant will pass the test and survive.<br />
-We now need to improve our tests, for example by adding a second test case:<br />
+We therby know that we need to improve our tests, for example by adding a second test case:<br />
 `assert add(3, 5) == 8`<br />
 
 **Challenges**
