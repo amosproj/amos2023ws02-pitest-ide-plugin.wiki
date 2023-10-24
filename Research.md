@@ -27,7 +27,7 @@ Mutated Code (change + to -):<br />
 
 In this case, the mutant will pass the test and survive.<br />
 We now need to improve our tests, for example by adding a second test case:<br />
-`assert add(3, 5) == `<br />
+`assert add(3, 5) == 8`<br />
 
 **Challenges**
 For projects with a large code basis mutation testing can take a lot of time and computational resources. In such cases, one might schedule regular mutation testing runs, such as nightly or weekly. Some projects may choose to run mutation tests more frequently on the most critical or frequently changing parts of the codebase. This selective approach ensures that the most important areas are well-covered.
