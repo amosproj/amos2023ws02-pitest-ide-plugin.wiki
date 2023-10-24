@@ -44,6 +44,9 @@ Pitest (formerly known as "PIT") is a widely used open-source mutation testing t
 4. Detailed Reports: Pitest generates comprehensive HTML and XML reports that provide insights into the mutation testing results, including mutation score, killed/surviving mutants, and test case information.
 5. Mutation Analysis Thresholds: One can configure Pitest to set mutation analysis thresholds, helping to define what level of mutation score is acceptable for the project.
 
+## Installation guide (PIT Gradle plugin) ##
+
+There are several ways to install Pitest, including as a command line tool line or as a plugin. Since it is generally recommended against installing the command line tool and given that our project uses Gradle as its build system, please refer to the installation guide for the Gradle plugin for PIT by Marcin Zajączkowski: https://gradle-pitest-plugin.solidsoft.info/
 
 # JetBrains IntelliJ Plugin
 
