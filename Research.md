@@ -1,4 +1,4 @@
-## Mutation Testing
+# Mutation Testing
 **Definition:** 
 Mutation testing is a software testing technique where the source code is intentionally modified (mutated) to create faulty versions (mutants) of the tests of a program.
 
@@ -34,7 +34,7 @@ For projects with a large code basis mutation testing can take a lot of time and
 
 
 
-## The Pitest Framework
+# The Pitest Framework
 Pitest (formerly known as "PIT") is a widely used open-source mutation testing tool for Java applications. It is highly configurable and provides detailed reports on mutation testing results.
 
 **Features of Pitest:**
