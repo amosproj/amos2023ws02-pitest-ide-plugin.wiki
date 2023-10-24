@@ -45,3 +45,57 @@ Pitest (formerly known as "PIT") is a widely used open-source mutation testing t
 5. Mutation Analysis Thresholds: One can configure Pitest to set mutation analysis thresholds, helping to define what level of mutation score is acceptable for the project.
 
 
+# JetBrains IntelliJ Plugin
+
+JetBrains offers a guide on how to develop plugins: [JetBrains Plugin Development guide](https://plugins.jetbrains.com/docs/intellij/developing-plugins.html). It suggests to use either IntelliJ IDEA Community Edition or IntelliJ IDEA Ultimate for developing plugins which can be found [here](https://www.jetbrains.com/idea/download/) using the [Gradle platform](https://plugins.jetbrains.com/docs/intellij/tools-gradle-intellij-plugin.html). The main ways to start creating a Gradle Plugin are:
+
+- The dedicated generator in IntelliJs New Wizard which creates a minimal plugin: [guide](https://plugins.jetbrains.com/docs/intellij/creating-plugin-project.html#creating-a-plugin-with-new-project-wizard)
+- The IntelliJ Plugin Platform Template found on GitHub which includes the required project files in addition to a configuration for the GitHub Actions CI workflows: [guide](https://plugins.jetbrains.com/docs/intellij/plugin-github-template.html)
+
+## Gradle-based Plugin: structure and requirements
+
+### Structure
+
+```
+my_plugin
+├── .run
+│   └── Run IDE with Plugin.run.xml
+├── gradle
+│   └── wrapper
+│       ├── gradle-wrapper.jar
+│       └── gradle-wrapper.properties
+├── src
+│   └── main
+│       ├── kotlin
+│       └── resources
+│           └── META-INF
+│               ├── plugin.xml
+│               └── pluginIcon.svg
+├── .gitignore
+├── build.gradle.kts
+├── gradle.properties
+├── gradlew
+├── gradlew.bat
+└── settings.gradle.kts
+```
+
+[Elements of a plugin](https://plugins.jetbrains.com/docs/intellij/plugin-structure.html)
+
+### Requirements (Plugin User Experience)
+
+- Ease of use
+- Stability
+  - Functional tests are required
+  - An issue tracker for users to report bugs
+- Performance (well optimized)
+- Small plugin size (including dependencies)
+- Consistent in terms of behavior and design (UI)
+- High quality UI texts
+- Clear description of the plugin
+
+### Things we need to discuss
+
+- group-name: e.g. com.amos.mutationmate
+- artifact: e.g. PIT mutationmate
+- default is kotlin, but we may add java support (JDK 11 or 17)
+
