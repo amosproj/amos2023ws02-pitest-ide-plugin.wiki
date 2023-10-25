@@ -105,5 +105,5 @@ my_plugin
 
 ## Pitest Outputfile Formats
 - Pitest can output the Mutation test information by default in HTML, XML and CSV.
-- Furthermore pitest offers the interface [MutationResultListener](https://github.com/hcoles/pitest/blob/master/pitest-entry/src/main/java/org/pitest/mutationtest/MutationResultListener.java#L3). This interface can be used to write the Mutation Results in any file format. So the developer has to write his custom listener.
+- Furthermore pitest offers the interface [MutationResultListener](https://github.com/hcoles/pitest/blob/master/pitest-entry/src/main/java/org/pitest/mutationtest/MutationResultListener.java#L3). This interface can be used to write the Mutation Results in any file format. So the developer has to write his custom listener. An example of a JSON Listener can be found [here](https://github.com/STAMP-project/pitest-descartes/blob/master/src/main/java/eu/stamp_project/descartes/reporting/JsonReportListener.java).
 - [Arcumate](https://docs.arcmutate.com/docs/git-integration.html) offers a Github Integration plugin to run pitest against pull requests. In order for this to work the mutation results are stored in a JSON File. (Unfortutnatly this software is not open source so we cannot take a look at the source code)
