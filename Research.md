@@ -32,7 +32,7 @@ We therby know that we need to improve our tests, for example by adding a second
 **Challenges**
 - For projects with a large code basis mutation testing can take a lot of time and computational resources. In such cases, one might schedule regular mutation testing runs, such as nightly or weekly. Some projects may choose to run mutation tests more frequently on the most critical or frequently changing parts of the codebase. This selective approach ensures that the most important areas are well-covered.
 - Stubborn Mutation
-
+- Equivalent Mutation
 
 # The Pitest Framework
 Pitest (formerly known as "PIT") is a widely used open-source mutation testing tool for Java applications. It is highly configurable and provides detailed reports on mutation testing results.
