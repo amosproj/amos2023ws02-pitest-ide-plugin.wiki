@@ -1,0 +1,100 @@
+# Coding and Git Guidelines
+
+## Code
+
+- We adhere to the **Kotlin Coding Conventions** as described here:
+    https://kotlinlang.org/docs/coding-conventions.html
+- That includes directory structure, filenames, formatting and naming schemes.
+  Keep in mind to use *descriptive* names.
+- Set the kotlin formatter in the IDE to achieve consistent code formatting ([how-to](https://kotlinlang.org/docs/coding-conventions.html#apply-the-style-guide)).
+- Use `TODO: xxx` comments for uncompleted work and do not leave unnecessary code as comment.
+
+
+### Inclusion of MIT license in the source code
+- use the [REUSE SOFTWARE](https://reuse.software/) format to declare license and copyright
+  - [Documentation](https://reuse.readthedocs.io/en/latest/)
+  - [Tutorial](https://reuse.software/tutorial/)
+  - [API](https://api.reuse.software/info/git.fsfe.org/reuse/api)
+- Each file needs to contain SPDX-FileCopyrightText and SPDX-License-Identifier tags in the header
+   ```
+   /*
+   * SPDX-License-Identifier: MIT)
+   * SPDX-FileCopyrightText: 2023 firstname lastname <email>
+   * SPDX-FileCopyrightText: 2023 firstname lastname <email>
+   */
+   ```
+
+
+## Git
+
+#### Main branch
+
+- The `main`-branch is solely for production ready code.
+- Commits to the `main`-branch are only allowed through approved pull requests (PR) without any outstanding change requests and through merge commits.
+- Approval of pull requests should only be done after at least one peer has reviewed the proposed changes.
+- If automated tests exist, these have to complete successfully before the PR can be merged.
+- Only submit a PR when the feature/task/... is completely done.
+- When creating a PR make sure to link it to the respective issue as shown [here](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue).
+
+Any feature branches are created off of the main branch.
+
+*These rules should be persisted in the repositories branch protection rules.*
+
+#### Naming conventions
+
+##### Branches
+
+- Branches should follow the following naming strategy:
+  ```
+  <category>/<issue number>-<feature-name>
+  ```
+
+Possible categories include
+- `feature`
+- `bugfix`
+- `hotfix`
+- ...
+
+Following these branching naming rules helps in easily identifying the purpose of each branch and understanding its role in the development process.
+
+Make sure that there exists only one branch per issue.
+
+##### Commits
+
+- Write meaningful and descriptive commit messages that succinctly describe the changes made.
+- Use imperative language and **start with a verb in the present tense** for the commit message.
+
+
+#### Potential workflow
+
+A potential workflow could look something like this:
+
+- Create a feature branch from `main`, for example `feature/22-plugin-ui-tests`
+- Do some development, and commit the changes
+- Push the feature branch to your remote repository and create PR
+- Make changes that might be requested by reviewers
+- Make sure that tests complete successfully
+- If approval is given, rebase the branch and merge into main
+
+
+### General
+
+- **Do not push code that does not build!**
+- Use only one account and one email
+- Sign-off your commits!
+  ```
+  git commit -m "Text" --signoff
+  ```
+
+- Pair Programming:
+
+  Include an empty line between the commit text and the Co-authored-by entries.
+  Also be careful with the empty space between the name and the email of the authors.
+  ```
+  git commit -a -m "Description of commit
+
+  > Co-authored-by: firstname lastname <email>
+  > Co-authored-by: firstname lastname <email>
+  "
+  ```
+
