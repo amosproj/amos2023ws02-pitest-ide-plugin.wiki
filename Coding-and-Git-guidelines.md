@@ -48,6 +48,8 @@ Any feature branches are created off of the main branch.
   ```
   <category>/<issue number>-<feature-name>
   ```
+Please use hyphens ('-') instead of white spaces for the feature name.
+
 
 Possible categories include
 - `feature`
