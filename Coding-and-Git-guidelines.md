@@ -15,7 +15,7 @@
   - [Documentation](https://reuse.readthedocs.io/en/latest/)
   - [Tutorial](https://reuse.software/tutorial/)
   - [API](https://api.reuse.software/info/git.fsfe.org/reuse/api)
-- Each file needs to contain SPDX-FileCopyrightText and SPDX-License-Identifier tags in the header (this will automatically be checked by the _reuse_ pre-commit git hook, see [pre-commit](#git-hooks-&-pre-commit)).
+- Each file needs to contain SPDX-FileCopyrightText and SPDX-License-Identifier tags in the header (this will automatically be checked by the _reuse_ pre-commit git hook, see [pre-commit](#git-hooks--pre-commit)).
    ```
    /*
    * SPDX-License-Identifier: MIT)
