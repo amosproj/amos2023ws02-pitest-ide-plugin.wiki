@@ -1,6 +1,4 @@
-# Coding and Git Guidelines
-
-## Code
+# Code
 
 - We adhere to the **Kotlin Coding Conventions** as described here:
     https://kotlinlang.org/docs/coding-conventions.html
@@ -10,7 +8,7 @@
 - Use `TODO: xxx` comments for uncompleted work and do not leave unnecessary code as comment. 
 
 
-### Inclusion of MIT license in the source code
+## Inclusion of MIT license in the source code
 - use the [REUSE SOFTWARE](https://reuse.software/) format to declare license and copyright
   - [Documentation](https://reuse.readthedocs.io/en/latest/)
   - [Tutorial](https://reuse.software/tutorial/)
@@ -24,9 +22,9 @@
    */
    ```
 
-## Git
+# Git
 
-#### Main branch
+## Main branch
 
 - The `main`-branch is solely for production ready code.
 - Commits to the `main`-branch are only allowed through approved pull requests (PR) without any outstanding change requests and through merge commits.
@@ -39,9 +37,15 @@ Any feature branches are created off of the main branch.
 
 *These rules should be persisted in the repositories branch protection rules.*
 
-#### Naming conventions
+## Git Hooks & Pre-Commit
+- [Git Hooks](https://githooks.com/) are scripts that are run before a commit to check for issues in code such as missing semicolons, trailing whitespace, and debug statements.
+- [Pre-commit](https://pre-commit.com/) is a package manager for git hooks. 
+- [Install pre-commit](https://pre-commit.com/#installation) to automatically run the git hooks specified in _.pre-commit-config.yaml_ when committing code.
+- The pre-commit config contains a _reuse_ hook for checking that all files contain a license tag. When committing an image (e.g. _myimage.png_), an additional file with the same name followed by the _license_ extension (e.g. _myimage.png.license_) containing the SPDX-FileCopyrightText and SPDX-License-Identifier tags should also be committed for the _reuse_ hook to pass.
 
-##### Branches
+## Naming conventions
+
+### Branches
 
 - Branches should follow the following naming strategy:
   ```
@@ -60,20 +64,12 @@ Following these branching naming rules helps in easily identifying the purpose o
 
 Make sure that there exists only one branch per issue.
 
-##### Commits
+### Commits
 
 - Write meaningful and descriptive commit messages that succinctly describe the changes made.
 - Use imperative language and **start with a verb in the present tense** for the commit message.
 
-###### Git Hooks & Pre-Commit
-- [Git Hooks](https://githooks.com/) are scripts that are run before a commit to check for issues in code such as missing semicolons, trailing whitespace, and debug statements.
-- [Pre-commit](https://pre-commit.com/) is a package manager for git hooks. 
-- [Install pre-commit](https://pre-commit.com/#installation) to automatically run the git hooks specified in _.pre-commit-config.yaml_ when committing code.
-- The pre-commit config contains a _reuse_ hook for checking that all files contain a license tag. When committing an image (e.g. _myimage.png_), an additional file with the same name followed by the _license_ extension (e.g. _myimage.png.license_) containing the SPDX-FileCopyrightText and SPDX-License-Identifier tags should also be committed for the _reuse_ hook to pass.
-
-
-
-#### Potential workflow
+## Potential workflow
 
 A potential workflow could look something like this:
 
@@ -85,7 +81,7 @@ A potential workflow could look something like this:
 - If approval is given, rebase the branch and merge into main
 
 
-### General
+## General
 
 - **Do not push code that does not build!**
 - Use only one account and one email
