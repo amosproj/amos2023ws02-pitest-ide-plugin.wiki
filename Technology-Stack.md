@@ -6,7 +6,7 @@ Programming Language: Kotlin/Java [to be decided upon]
 - **Gradle:** as the build system
 - **Pitest-Gradle/Maven-Plugin:** Setup by the user to integrate running their mutation tests into the build environment
 - **Git/Github:** for source code management & collaboration
-- **Testing:** JUnit as a test framework
+- **JUnit:** as a test framework
 - **Frontend:** The UI for the plugin will be developed using Swing or JavaFX
 - **Plugin dependencies:** The developed plugin will have the following dependencies:
   - **[GradleConnector](https://docs.gradle.org/current/javadoc/org/gradle/tooling/GradleConnector.html):** Allows the plugin to run a gradle task, which in turn will execute the pitest mutation testing. Alternatively [Maven Invoker API](https://maven.apache.org/shared/maven-invoker/usage.html) if maven is used as a build system.
