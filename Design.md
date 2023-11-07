@@ -1,6 +1,7 @@
 # Runtime Components Diagram
 ![runtime-diagram_final drawio](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/62472091/cf7937c5-211a-4705-a5ad-3a18bbeed59f)
 
+
 After installing our plugin, users gain the capability to configure mutation tests.
 This can be achieved by specifying values for verbosity, mutators, targeting tests, and more in a separate window.
 Additionally, within the code editor, buttons are provided for initiating, rerunning, and stopping the execution of the Pitest runs.
@@ -14,6 +15,7 @@ Our plugin parses the generated report to present Line Coverage, Mutation Covera
 
 # Code Components Diagram
 ![code-diagram_final](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/62472091/9325b43f-11b0-410f-ace9-354238a42685)
+
 
 The TestConfigurator provides users in the editor with the ability to configure and manage mutation test runs. 
 Our plugin will configure the test runs by editing the corresponding Gradle build file.
