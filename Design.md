@@ -1,5 +1,6 @@
 # Runtime Components Diagram
 ![]()
+
 After installing our plugin, the user will have the ability to configure mutation tests. 
 Within the code editor, there will be buttons to initiate, rerun, and halt the execution of the Pitest run.
 
@@ -10,6 +11,7 @@ Upon clicking the "start" button, the Gradle-Task 'pitest' will be executed in t
 
 # Code Components Diagram
 ![]()
+
 The GradleConnector class enables us to establish a connection with Gradle, allowing us to execute the Gradle-Task "pitest". 
 This execution will produce an XML report containing the results of the mutation tests. 
 Our XMLParser will extract the essential information and store them for further processing.
