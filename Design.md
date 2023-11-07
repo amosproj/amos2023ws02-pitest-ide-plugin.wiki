@@ -1,6 +1,18 @@
 # Runtime Components Diagram
 ![]()
+After installing our plugin, the user will have the ability to configure mutation tests. 
+Within the code editor, there will be buttons to initiate, rerun, and halt the execution of the Pitest run.
 
+To implement the plugin, we will utilize the IntelliJ Platform Plugin SDK. The SDK employs Java Swing for frontend development.
+Our frontend components will communicate with the backend, which is written in Java.
+
+Upon clicking the "start" button, the Gradle-Task 'pitest' will be executed in the background. Our plugin will extract the necessary information from the generated report and display Line Coverage, Mutation Coverage, and Test Strength. Passed tests will be shown in green, while failed tests will be displayed in red. Additionally, for each line, the results of the mutation test will be presented as inline annotations.
 
 # Code Components Diagram
 ![]()
+The GradleConnector class enables us to establish a connection with Gradle, allowing us to execute the "pitest" Gradle task. 
+This execution will produce an XML report containing the results of the mutation tests. 
+Our XMLParser will extract the essential information and store them for further processing.
+
+The results will be displayed in the ToolsWindow as red/green bars. Additionally, we will print the results on the command line.
+When a user hovers over a specific code line in the editor, the results for that line will also be shown.
