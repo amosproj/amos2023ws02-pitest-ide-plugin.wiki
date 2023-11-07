@@ -15,4 +15,4 @@ This execution will produce an XML report containing the results of the mutation
 Our XMLParser will extract the essential information and store them for further processing.
 
 The results will be displayed in the ToolsWindow as red/green bars. Additionally, we will print the results on the command line.
-When a user hovers over a specific code line in the editor, the results for that line will also be shown.
+When a user hovers over a specific code line in the editor, the results for that line will be shown.
