@@ -12,6 +12,7 @@ Upon clicking the "start" button, the Gradle-Task 'pitest' will be executed in t
 # Code Components Diagram
 ![]()
 
+The TestConfigurator provides the user in the editor the ability to configure and manage mutation test runs.
 The GradleConnector class enables us to establish a connection with Gradle, allowing us to execute the Gradle-Task "pitest". 
 This execution will produce an XML report containing the results of the mutation tests. 
 Our XMLParser will extract the essential information and store them for further processing.
