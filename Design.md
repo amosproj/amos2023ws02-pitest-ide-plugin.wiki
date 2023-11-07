@@ -15,11 +15,12 @@ Our plugin parses the generated report to present Line Coverage, Mutation Covera
 # Code Components Diagram
 ![]()
 
-The TestConfigurator provides the user in the editor the ability to configure and manage mutation test runs.
-Our Plugin will configure the Test runs by editing the corresponding gradle build file.
+The TestConfigurator provides users in the editor with the ability to configure and manage mutation test runs. 
+Our plugin will configure the test runs by editing the corresponding Gradle build file.
 The GradleConnector class enables us to establish a connection with Gradle, allowing us to execute the Gradle-Task "pitest".
-This execution will produce an XML report containing the results of the mutation tests. 
-Our XMLParser will extract the essential information and store them for further processing.
+This execution will generate an XML report containing the results of the mutation tests.
+Our XMLParser will extract the necessary information and store it for further processing.
 
-The results will be displayed in the ToolsWindow as red/green bars. Additionally, we will print the results on the command line.
-When a user hovers over a specific code line in the editor, the results for that line will be shown.
+The results will be presented in the ToolsWindow as red and green bars.
+Additionally, we will print the results on the command line.
+When a user hovers over a specific code line in the editor, the results for that line will be displayed.
