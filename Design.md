@@ -16,7 +16,7 @@ Our plugin will extract the necessary information from the generated report and 
 ![]()
 
 The TestConfigurator provides the user in the editor the ability to configure and manage mutation test runs.
-Or Plugin will configure the Test runs by editing the corresponding gradle build file.
+Our Plugin will configure the Test runs by editing the corresponding gradle build file.
 The GradleConnector class enables us to establish a connection with Gradle, allowing us to execute the Gradle-Task "pitest".
 This execution will produce an XML report containing the results of the mutation tests. 
 Our XMLParser will extract the essential information and store them for further processing.
