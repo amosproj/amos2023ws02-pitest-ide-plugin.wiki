@@ -1,4 +1,4 @@
-Programming Language: Kotlin/Java [to be decided upon]
+Programming Language: Kotlin. Java can be used if strictly necessary for certain tasks and no statisfying kotlin solution is avaliable.
 
 - **Intellij IDE:** The user will interface with the plugin through the Intellij IDEA IDE or Android Studio.
 - **[Intellij Plugin SDK](https://plugins.jetbrains.com/docs/intellij/welcome.html):** main framework for development of the actual plugin
