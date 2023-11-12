@@ -10,6 +10,7 @@ To build the plugin, make sure to be inside the plugin folder "pitmutationmate" 
 
 # Run
 To run the plugin:
+
 `
 ./gradlew runIDE
 `
