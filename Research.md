@@ -62,6 +62,7 @@ pitest {
 ```
 ## Configurations and parameters available in PITest ##
 See [List of PITest parameters](https://github.com/szpak/gradle-pitest-plugin/blob/master/src/main/groovy/info/solidsoft/gradle/pitest/PitestPluginExtension.groovy)
+
 taskClasspath, mutableCodePaths, sourceDirs, reportDir, verbosity and pitestVersion are automatically set by the plugin. 
 sourceDirs, reportDir, verbosity and pitestVersion can be overridden.
 
