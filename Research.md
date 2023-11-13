@@ -50,13 +50,15 @@ Pitest (formerly known as "PIT") is a widely used open-source mutation testing t
 There are several ways to install Pitest, including as a command line tool line or as a plugin. Since it is generally recommended against installing the command line tool and given that our project uses Gradle as its build system, please refer to the installation guide for the Gradle plugin for PIT by Marcin Zajączkowski: https://gradle-pitest-plugin.solidsoft.info/
 
 ## How to configure PITest ##
-`pitest {
+```
+pitest {
     targetClasses = ['our.base.package.*']  //by default "${project.group}.*"
     pitestVersion = '1.15.0' //not needed when a default PIT version should be used
     threads = 4
     outputFormats = ["XML", "HTML"]
     timestampedReports = false
-}`
+}
+```
 
 taskClasspath, mutableCodePaths, sourceDirs, reportDir, verbosity and pitestVersion are automatically set by the plugin. 
 sourceDirs, reportDir, verbosity and pitestVersion can be overridden.
