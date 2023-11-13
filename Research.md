@@ -38,7 +38,7 @@ We therby know that we need to improve our tests, for example by adding a second
 # The Pitest Framework
 Pitest (formerly known as "PIT") is a widely used open-source mutation testing tool for Java applications. It is highly configurable and provides detailed reports on mutation testing results.
 
-**Features of Pitest:**
+## Features of Pitest:
 1. Easy Integration: Pitest can be easily integrated into the Java project using build tools like Maven or Gradle.
 2. Mutation Strategies: Pitest supports various mutation strategies, including replacing method calls with no-ops, changing mathematical operations, and more. This is done by bytecode manipulation which makes it one of the fastest mutation testing frameworks.
 3. Parallel Execution: Pitest can run mutations in parallel, which can significantly speed up the testing process.
