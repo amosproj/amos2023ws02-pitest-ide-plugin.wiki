@@ -74,11 +74,20 @@ Make sure that there exists only one branch per issue.
 A potential workflow could look something like this:
 
 - Create a feature branch from `main`, for example `feature/22-plugin-ui-tests`
-- Do some development, and commit the changes
-- Push the feature branch to your remote repository and create PR
+- Do some development, and commit the changes. **start with a verb in the present tense**
+- Push the feature branch to your remote repository
+- Create a Pull Request **once the work on the feature is done**
 - Make changes that might be requested by reviewers
 - Make sure that tests complete successfully
-- If approval is given, rebase the branch and merge into main
+- If approval is given, **rebase** the branch and merge into main
+
+
+Pull Request workflows:
+
+- Whoever creates a PR is responsible for merging it
+- Assign reviewers based on who you think is best able to perform a review.
+  In general everybody should be able to review a PR
+- As a reviewer: [Here](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request) is a good description of how to review a PR
 
 
 ## General
