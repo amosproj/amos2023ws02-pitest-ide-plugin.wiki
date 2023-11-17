@@ -123,9 +123,9 @@ my_plugin
 ## How to Upload a Plugin and Get It Approved on JetBrains Marketplace (Webinar)
 
 ### How to upload the Plugin
-- Sign in to JetBrains Marketplace
-- Build the plugin. Then in the user account, it can be uploaded as a .zip or .jar file
-- A custom page can be created to add steps on how to download and use the plugin
+- Sign in to JetBrains Marketplace.
+- Build the plugin. Then in the user account, it can be uploaded as a .zip or .jar file.
+- A custom page can be created to add steps on how to download and use the plugin.
 
 ### How to get it approved
 The following 4 steps are done by the JetBrains Team to check if a plugin can be approved or not.
@@ -134,24 +134,15 @@ The following 4 steps are done by the JetBrains Team to check if a plugin can be
 - Manual Review: Essential to manually check the plugin during the moderation process.
 - Auto-Test: Installs the plugin and checks for exceptions during regular workflow. This auto-test can be set up locally by reaching out to the support team.
 
-Tips for Approval:
-
-    Clearly show the plugin's functionality in screenshots, focusing only on IntelliJ IDEA.
-    Use a custom logo for the plugin.
-    Apply suitable tags.
-    Choose a unique, short, and relevant name for the plugin.
-    Ensure the description is in English, with the option for other languages in subsequent chapters.
-    Make the source code publicly available.
-
 ### Common Rejection Reasons
-- The Plugin's functionality is not clearly shown in screenshots.
+- The Plugin's functionality is not clearly shown in the screenshots.
 - Plugin description lacking clarity. The description should be in English, with the option for other languages in subsequent chapters.
-- Compatibility issues reported by Plugin Verifier (run it locally before uploading the plugin)
-- Use of not suitable tags.
-- Use of a default logo
-- Source code is not publicly available
-- Inappropriate plugin name (the name should be unique, short and relevant)
-- Incorrect use of change notes (dont't use notes from the plugin template)
+- Compatibility issues reported by Plugin Verifier (run it locally before uploading the plugin).
+- The tags used are not suitable for the plugin.
+- Use of a default logo.
+- Source code is not publicly available.
+- Inappropriate plugin name (the name should be unique, short and relevant).
+- Incorrect use of change notes (dont't use notes from the plugin template).
 
 [Here](https://www.youtube.com/watch?v=4nCpkhVZsxM) is the recording of the webinar.
 
