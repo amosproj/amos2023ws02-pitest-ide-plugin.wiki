@@ -174,7 +174,7 @@ class nameOfClassThatsToTestTests{
 }
 ```
 ## How to acces Test Data
-There are diffrent ways to acces test data:
+There are several ways to access test data:
 * Using Hardcoded Data:
 ```kotlin
 @Test
