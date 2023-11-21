@@ -160,7 +160,7 @@ import org.junit.jupiter.api.Test
 class nameOfClassThatsToTestTests{
 
     @Test
-    fun nameOfFunctionThatsToTest_nameOfTestdatasetThatsUsed() {
+    fun nameOfFunctionThatsToTest_nameOfTestDataSetThatsUsed() {
         // Arrange
         val a = 3
         val b = 5
