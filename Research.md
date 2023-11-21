@@ -157,10 +157,10 @@ The following 4 steps are done by the JetBrains Team to check if a plugin can be
 import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 
-class ExampleTests{
+class _nameOfClassThatsToTest_Tests{
 
     @Test
-    fun testOne() {
+    fun _nameOfFunctionThatsToTest___nameOfTestdatasetThatsUsed_() {
         // Arrange
         val a = 3
         val b = 5
