@@ -152,15 +152,15 @@ The following 4 steps are done by the JetBrains Team to check if a plugin can be
 - [Arcumate](https://docs.arcmutate.com/docs/git-integration.html) offers a Github Integration plugin to run pitest against pull requests. In order for this to work the mutation results are stored in a JSON File. But our Plugin shouldn't rely on another Plugin, it should be possible to use it independently. (Unfortutnatly this software is not open source so we cannot take a look at the source code)
 
 # Testing
-## Example class
+## Example test class
 ```kotlin
 import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 
-class _nameOfClassThatsToTest_Tests{
+class nameOfClassThatsToTestTests{
 
     @Test
-    fun _nameOfFunctionThatsToTest___nameOfTestdatasetThatsUsed_() {
+    fun nameOfFunctionThatsToTest_nameOfTestdatasetThatsUsed() {
         // Arrange
         val a = 3
         val b = 5
@@ -172,8 +172,6 @@ class _nameOfClassThatsToTest_Tests{
         assertEquals(8, result, "Addition failed: $a + $b should be 8")
     }
 }
-
-
 ```
 ## Further Information
 For further information concerning testing see: [IntelliJ - Testing](https://plugins.jetbrains.com/docs/intellij/testing-plugins.html)
