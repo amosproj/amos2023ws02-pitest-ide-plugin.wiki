@@ -206,3 +206,70 @@ fun testAddition() {
 ```
 ## Further Information
 For further information concerning testing see: [IntelliJ - Testing](https://plugins.jetbrains.com/docs/intellij/testing-plugins.html)
+
+# Running PITest and overwriting configuration
+
+## Gradle
+
+Most common is the [gradle-pitest-plugin](https://gradle-pitest-plugin.solidsoft.info/).
+Running the gradle task `pitest` is already implemented in the `GradleTaskExecutor.kt`.
+It is configured within the `pitest` plugin configuration block.
+The drawback is that it has no direct way of overwriting the configurations inside that block.
+To overwrite these settings, we need to provide a separate gradle plugin.
+The gradle-pitest-plugin itself mentions the [gradle-override-plugin](https://github.com/nebula-plugins/gradle-override-plugin) to override settings via the command line, but it does not support complex datatypes like lists/sets/directories/...
+Thus as a proof-of-concept plugin was added [here](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/tree/Experimental/41-research-pitest-running) to demonstrate how to override the gradle-pitest-plugin's configuration.
+
+As of now it is able to overwrite
+- reportDir as Directory
+- targetClasses as a Set
+- targetTests as a Set
+- timestampedReports as a Boolean
+- verbose as bool
+- outputFormats as a Set
+- threads as an Integer
+
+### Drawbacks
+
+- Need to maintain an additional plugin
+- Users of PITmutationmate plugin need to include another plugin in their build.gradle[.kts]
+
+### Advantages
+
+- No need to parse pitest configuration
+- No need to deal with classpaths etc (as opposed to running directly from the command line)
+
+## Command line
+
+Running PITest directly from the cli can be done like this:
+
+```
+java -cp <your classpath including pit jar and dependencies> \
+    org.pitest.mutationtest.commandline.MutationCoverageReport \
+    --reportDir <outputdir> \
+    --targetClasses com.your.package.tobemutated* \
+    --targetTests com.your.package.*
+    --sourceDirs <pathtosource>
+```
+
+This is still TODO
+
+### Drawbacks
+
+Preliminary drawbacks i see with this approach:
+- How to get the **complete** pitest configuration?
+    - -> We would have to read and convert existing settings from - say gradle-pitest-plugin - to a valid commandline call.
+- How to get a proper classpath for the testes classes and used tests?
+
+### Advantages
+
+- **No need for extra plugin**
+- Might be easier to adapt to other build tools
+- Easier way to give the user the ability to change detailed pites run configuration
+
+## Maven
+
+TODO
+
+### Drawbacks
+
+### Advantages
