@@ -299,5 +299,5 @@ Given the classpath issues i would recommend using a gradle-plugin for overwriti
 
 ## Maven
 
-Maven might require changes to the POM to allow overwriting the configuration as it is mentioned [here](https://stackoverflow.com/q/4660047) that it does not support overwriting a set configuration in the POM.
+Maven might require changes to the POM to allow overwriting the configuration as it is mentioned [here](https://issues.apache.org/jira/browse/MNG-4979) that it does not support overwriting a set configuration in the POM.
 It does provide an API but that has not yet been looked at in detail.
