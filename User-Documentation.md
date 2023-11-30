@@ -19,6 +19,9 @@ Mutation testing is a software testing technique where the source code is intent
 
 <a name="Software_Tools_requirements"></a>
 ## 2.1 Software Tools requirements
+The Plugin is developed for the [IntelliJ IDEA](https://www.jetbrains.com/de-de/idea/) IDE 
+
+[PITest](https://pitest.org/)
 
 <a name="Running_the_code"></a>
 ## 2.2 Running the code
