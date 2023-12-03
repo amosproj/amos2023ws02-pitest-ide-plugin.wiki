@@ -68,17 +68,21 @@ Frontend: The UI for the plugin will be developed using Swing or JavaFX
 Plugin dependencies: The developed plugin will have the following dependencies:
 [GradleConnector](https://docs.gradle.org/current/javadoc/org/gradle/tooling/GradleConnector.html): Allows the plugin to run a gradle task, which in turn will execute the pitest mutation testing. Alternatively [Maven Invoker API](https://maven.apache.org/shared/maven-invoker/usage.html) if maven is used as a build system.
 
-<a name="Technology_Summary"></a>
-## Technology Summary
-
 <a name="Team_Member"></a>
 # Team Members
 
+Erben Emanuel
+Nützel Felix
+Heimbs Lennart
+Böhm Luca
+Malliaros Nikolaos
+Herzig Tim Niklas
+Fogarty Liam
+Oberson Brianne
+Dargel Olivia
+
 <a name="Roles_and_Responsibilities"></a>
 ## Roles and Responsibilities
-
-<a name="Significant_milestones"></a>
-# Significant milestones
-
-<a name="Conclusion"></a>
-# Conclusion
+Product owners: Erben Emanuel, Nützel Felix
+Software Developers: Heimbs Lennart, Böhm Luca, Malliaros Nikolaos, Herzig Tim Niklas, Fogarty Liam, Oberson Brianne
+Scrum Master: Dargel Olivia
