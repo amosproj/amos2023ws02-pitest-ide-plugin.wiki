@@ -9,8 +9,6 @@
 * [5. Technology Stack](Technology_Stack)
 * [6. Team Members](Team_Members)
     * [6.1 Roles and Responsibilities](Roles_and_Responsibilities)
-* [7. Significant milestones](Significant_milestones)
-* [8. Conclusion](Conclusion)
 
 
 <a name="Introduction"></a>
