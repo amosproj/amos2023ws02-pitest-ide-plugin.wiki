@@ -7,7 +7,7 @@
         * [4.2.1 Runtime Components](Runtime_Components)
         * [4.2.2 Code Components](Code_Components)
 * [5. Technology Stack](Technology_Stack)
-* [6. Team Members](Team_Member)
+* [6. Team Members](Team_Members)
     * [6.1 Roles and Responsibilities](Roles_and_Responsibilities)
 * [7. Significant milestones](Significant_milestones)
 * [8. Conclusion](Conclusion)
@@ -93,7 +93,7 @@ Frontend: The UI for the plugin will be developed using Swing or JavaFX
 Plugin dependencies: The developed plugin will have the following dependencies:
 [GradleConnector](https://docs.gradle.org/current/javadoc/org/gradle/tooling/GradleConnector.html): Allows the plugin to run a gradle task, which in turn will execute the pitest mutation testing. Alternatively [Maven Invoker API](https://maven.apache.org/shared/maven-invoker/usage.html) if maven is used as a build system.
 
-<a name="Team_Member"></a>
+<a name="Team_Members"></a>
 # Team Members
 
 Erben Emanuel
