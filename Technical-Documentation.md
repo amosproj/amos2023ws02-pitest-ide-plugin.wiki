@@ -51,7 +51,6 @@ Our product vision is to introduce an IntelliJ IDE plugin that not only presents
 ### Runtime Components
 ![runtime-diagram_final drawio](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/62472091/cf7937c5-211a-4705-a5ad-3a18bbeed59f)
 
-
 After installing our plugin, users gain the capability to configure mutation tests.
 This can be achieved by specifying values for verbosity, mutators, targeting tests, and more in a separate window.
 Additionally, within the code editor, buttons are provided for initiating, rerunning, and stopping the execution of the Pitest runs.
