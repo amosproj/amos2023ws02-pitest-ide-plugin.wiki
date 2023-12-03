@@ -7,7 +7,7 @@
         * [4.2.1 Runtime Components](Runtime_Components)
         * [4.2.2 Code Components](Code_Components)
 * [5. Technology Stack](Technology_Stack)
-* [6. TeamMember](Team_Member)
+* [6. Team Members](Team_Member)
     * [6.1 Roles and Responsibilities](Roles_and_Responsibilities)
 * [7. Significant milestones](Significant_milestones)
 * [8. Conclusion](Conclusion)
