@@ -34,13 +34,15 @@ Software quality hinges on robust testing practices. While code coverage remains
 
 PiTest, a leading tool in Mutation Testing, falls short due to its limited integration capabilities. It lacks the functionality to display test run results and configure test scope dynamically, creating a gap in assessing test effectiveness within the environment best known to the developer.
 
-Our product vision is to introduce an IntelliJ IDE plugin that not only presents PiTest results but also empowers users to seamlessly fine-tune test scopes, even down to specific classes. By integrating these features, we aim to bridge the existing gap, providing enhanced visibility and control within the familiar IntelliJ environment, thereby ensuring higher-quality test outcomes.
+Our product vision is to introduce an IntelliJ IDE plugin that not only presents PITest results but also empowers users to seamlessly fine-tune test scopes, even down to specific classes. By integrating these features, we aim to bridge the existing gap, providing enhanced visibility and control within the familiar IntelliJ environment, thereby ensuring higher-quality test outcomes.
 
 <a name="Software_Architecture"></a>
 # 4. Software Architecture
 
 <a name="Definitions_Acronyms_and_Abbreviations"></a>
 ## 4.1 Definitions, Acronyms and Abbreviations
+PITest: [PIT mutation testing](https://pitest.org/)
+
 
 <a name="Architecture_Overview"></a>
 ## 4.2 Architecture Overview
