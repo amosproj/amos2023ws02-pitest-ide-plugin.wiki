@@ -12,7 +12,9 @@
 
 
 <a name="Introduction"></a>
-# 1. Introduction
+# 1. Introduction: Enhancing Mutation Testing with the PiTest Plugin for IntelliJ IDE
+
+In the ever-evolving landscape of software development, the pursuit of higher quality code is paramount. Testing methodologies play a pivotal role in achieving this goal, with Mutation Testing standing out as a powerful approach to assess the resilience of test suites. In this context, our project emerges with a mission and vision focused on advancing Mutation Testing capabilities within the popular IntelliJ IDE through a dedicated plugin that seamlessly integrates with PiTest.
 
 <a name="Project_Mission"></a>
 # 2. Project Mission
