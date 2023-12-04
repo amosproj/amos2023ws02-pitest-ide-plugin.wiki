@@ -1,28 +1,28 @@
 # Project Build and Deployment Documentation
 
 ## Table of Contents
-* [Introduction](#1-introduction)
-    * [Purpose](#11-purpose)  
-    * [Scope](#12-scope)
+* [1 Introduction](#1-introduction)
+    * [1.1 Purpose](#11-purpose)  
+    * [1.2 Scope](#12-scope)
 
-* [Prerequisites](#2-prerequisites)
-    * [Software Dependencies](#21-software-dependencies)  
+* [2 Prerequisites](#2-prerequisites)
+    * [2.1 Software Dependencies](#21-software-dependencies)  
     * [GitHub Repository](#22-github-repository)  
 
-* [Build Process](#3-build-process)
-    * [Clone Repository](#31-clone-repository)  
-    * [Gradle Build](#32-gradle-build)  
-    * [Run Tests](#33-run-tests)  
-    * [Create JAR File](#34-create-jar-file)
+* [3 Build Process](#3-build-process)
+    * [3.1 Clone Repository](#31-clone-repository)  
+    * [3.2 Gradle Build](#32-gradle-build)  
+    * [3.3 Run Tests](#33-run-tests)  
+    * [3.4 Create JAR File](#34-create-jar-file)
 
-* [Deployment to GitHub](#4-deployment-to-github)
-    * [GitHub Actions](#41-github-actions)  
-    * [Workflow Configuration](#42-workflow-configuration)  
-    * [Deployment Triggers](#43-deployment-triggers)
+* [4 Deployment to GitHub](#4-deployment-to-github)
+    * [4.1 GitHub Actions](#41-github-actions)  
+    * [4.2 Workflow Configuration](#42-workflow-configuration)  
+    * [4.3 Deployment Triggers](#43-deployment-triggers)
 
-* [Troubleshooting](#5-troubleshooting)
-    * [Build Issues](#51-build-issues)  
-    * [Deployment Issues](#52-deployment-issues)
+* [5 Troubleshooting](#5-troubleshooting)
+    * [5.1 Build Issues](#51-build-issues)  
+    * [5.2 Deployment Issues](#52-deployment-issues)
 
 # 1. Introduction
 
