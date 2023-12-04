@@ -70,7 +70,7 @@ The JAR file will be located in build/libs/.
 
 # 4. Deployment to GitHub
 
-##4.1 GitHub Actions
+## 4.1 GitHub Actions
 Set up GitHub Actions by creating a .github/workflows/build.yml file. 
 
 ## 4.2 Workflow Configuration
