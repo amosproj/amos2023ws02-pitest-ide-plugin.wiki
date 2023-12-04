@@ -2,13 +2,13 @@
 * [2. Project Mission](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#2-project-mission)
 * [3. Project Vision](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#3-project-vision)
 * [4. Software Architecture](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#4-software-architecture)
-    * [4.1 Definitions, Acronyms and Abbreviations](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#41-definitions-acronyms-and-abbreviations)
-    * [4.2 Architecture Overview](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#42-architecture-overview)
-        * [4.2.1 Runtime Components](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#421-runtime-components)
-        * [4.2.2 Code Components](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#422-code-components)
+    * [4.1. Definitions, Acronyms and Abbreviations](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#41-definitions-acronyms-and-abbreviations)
+    * [4.2. Architecture Overview](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#42-architecture-overview)
+        * [4.2.1. Runtime Components](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#421-runtime-components)
+        * [4.2.2. Code Components](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#422-code-components)
 * [5. Technology Stack](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#5-technology-stack)
 * [6. Team Members](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#6-team-members)
-    * [6.1 Roles and Responsibilities](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#61-roles-and-responsibilities)
+    * [6.1. Roles and Responsibilities](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation#61-roles-and-responsibilities)
 
 
 # 1. Introduction: Enhancing Mutation Testing with the PiTest Plugin for IntelliJ IDE
