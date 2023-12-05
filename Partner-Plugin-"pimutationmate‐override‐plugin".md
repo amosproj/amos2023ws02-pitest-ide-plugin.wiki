@@ -49,6 +49,7 @@ Now the partner plugin will inspect the command line arguments to any gradle tas
 
 ## As a developer developing the PITmutationmate plugin
 
+0. install groovy (instructions [here](https://groovy-lang.org/install.html))
 1. make sure the plugin is set in the `plugins` section of the project that is using the PITmutationmate plugin.
 2. make sure the consuming project has the `mavenLocal` repository set in its `settings.gradle[.kts]`:
     ```
