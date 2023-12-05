@@ -28,7 +28,7 @@
 - [Technical Documentation](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation)
 - [Design](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Design)
 - [Tech Stack](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technology-Stack)
-- [Partner Plugin](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Partner-Plugin-"pitmutationmate-override-plugin")
+- [Partner Plugin](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Partner-Plugin-%22pimutationmate%E2%80%90override%E2%80%90plugin%22)
 
 </details>
 
