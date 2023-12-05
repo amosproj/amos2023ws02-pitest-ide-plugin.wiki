@@ -2,7 +2,7 @@
 
 ## [Coding & Git Guidelines](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Coding-and-Git-guidelines)
 <details>
-    <summary>Setup/Build Documentation</summary>
+    <summary><h2>Setup/Build Documentation</h2></summary>
 
 - [Build](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build)
 - [Deploy](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Deploy)
@@ -11,7 +11,7 @@
 </details>
 
 <details>
-    <summary>Research</summary>
+    <summary><h2>Research</h2></summary>
 
 - [JetBrains IntelliJ Plugin](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Research#jetbrains-intellij-plugin)
 - [Pitest](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Research#the-pitest-framework)
@@ -22,7 +22,7 @@
 </details>
 
 <details>
-    <summary>Design Documentation</summary>
+    <summary><h2>Design Documentation</h2></summary>
 
 - [Technical Documentation](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation)
 - [Design](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Design)
