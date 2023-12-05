@@ -25,6 +25,7 @@
     <summary>Design Documentation</summary>
 
 - [Technical Documentation](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technical-Documentation)
+- [Design](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Design)
 - [Tech Stack](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Technology-Stack)
 
 </details>
