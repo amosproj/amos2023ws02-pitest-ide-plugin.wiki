@@ -13,12 +13,18 @@
 <details>
     <summary><h2>Research</h2></summary>
 
-- [JetBrains IntelliJ Plugin](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/JetBrains-IntelliJ-Plugin)
-- [Pitest](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Pitest)
-- [Running PITest and overwriting configurations](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Running-PITest-and-overwriting-configuration)
+### Pitest
 - [Mutation Testing](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Mutation-Testing)
-- [Writing Tests: JUnit](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Testing)
+- [The Pitest Framework](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/The-Pitest-Framework)
+- [Running PITest and overwriting configurations](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Running-PITest-and-overwriting-configuration)
+
+
+### IntelliJ
+- [JetBrains IntelliJ Plugin](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/JetBrains-IntelliJ-Plugin)
+
+### General
 - [Existing Solutions](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Existing%E2%80%90Solutions)
+- [Writing Tests: JUnit](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Testing)
 
 </details>
 
