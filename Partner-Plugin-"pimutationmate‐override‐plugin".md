@@ -50,7 +50,7 @@ Now the partner plugin will inspect the command line arguments to any gradle tas
 ## As a developer developing the PITmutationmate plugin
 
 1. Install groovy (instructions [here](https://groovy-lang.org/install.html))
-2. Perform the steps from [the previous section](##as-a-user-of-the-pitmutationmate-intellij-plugin)
+2. Perform the steps from [the previous section](#as-a-user-of-the-pitmutationmate-intellij-plugin)
 3. Make sure the consuming project has the `mavenLocal` repository set in its `settings.gradle[.kts]`:
     ```
     pluginManagement {
@@ -74,7 +74,7 @@ To debug the plugin [use this tutorial](https://medium.com/grandcentrix/how-to-d
 
 To summarize the tutorial:
 1. Create a new run configuration `Remote Configuration`. Give it a name but keep all the other settings unchanged.
-2. Make sure all steps from [the previous section](##as-a-developer-developing-the-pitmutationmate-plugin) are performed.
+2. Make sure all steps from [the previous section](#as-a-developer-developing-the-pitmutationmate-plugin) are performed.
 3. _Manually_ run the gradle task from the command line in the consuming project:
     ```
     ./gradlew pitest -Dorg.gradle.debug=true -Dpitmutationmate.override.verbose=true --no-daemon
