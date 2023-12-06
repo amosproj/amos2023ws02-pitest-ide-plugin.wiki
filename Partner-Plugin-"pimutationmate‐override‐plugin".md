@@ -49,9 +49,9 @@ Now the partner plugin will inspect the command line arguments to any gradle tas
 
 ## As a developer developing the PITmutationmate plugin
 
-0. install groovy (instructions [here](https://groovy-lang.org/install.html))
-1. make sure the plugin is set in the `plugins` section of the project that is using the PITmutationmate plugin.
-2. make sure the consuming project has the `mavenLocal` repository set in its `settings.gradle[.kts]`:
+1. Install groovy (instructions [here](https://groovy-lang.org/install.html))
+2. Perform the steps from [the previous section](##-as-a-user-of-the-pitmutationmate-intellij-plugin)
+3. Make sure the consuming project has the `mavenLocal` repository set in its `settings.gradle[.kts]`:
     ```
     pluginManagement {
         repositories {
@@ -60,7 +60,7 @@ Now the partner plugin will inspect the command line arguments to any gradle tas
         }
     }
     ```
-3. make sure to publish the partner plugin to your _local_ maven repository from within the partner plugins project folder:
+4. Publish the partner plugin to your _local_ maven repository from within the partner plugins project folder:
     ```
     cd pitmutationmate-override-plugin
     ./gradlew publishToMavenLocal
