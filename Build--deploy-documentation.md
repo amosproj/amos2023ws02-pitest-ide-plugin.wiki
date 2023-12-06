@@ -67,10 +67,10 @@ The JAR file will be located in build/libs/.
 Set up GitHub Actions by creating a .github/workflows/build.yml file. 
 
 ## 4.2 Workflow Configuration
-Edit the workflow configuration file according to your project's needs. This example assumes a simple Java project, and additional steps may be required for more complex projects.
+Edit the workflow configuration file according to your project's needs. 
 
 ## 4.3 Deployment Triggers
-GitHub Actions will trigger the workflow on every push to the main branch. Adjust triggers in the workflow file to suit your requirements.
+GitHub Actions will trigger the workflow on every specified action. Adjust triggers in the workflow file to suit your requirements.
 
 # 5. Troubleshooting
 ## 5.1 Build Issues
