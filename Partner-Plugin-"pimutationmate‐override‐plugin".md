@@ -55,6 +55,7 @@ Now the partner plugin will inspect the command line arguments to any gradle tas
     ```
     pluginManagement {
         repositories {
+            gradlePluginPortal()
             mavenLocal()
             mavenCentral()
         }
