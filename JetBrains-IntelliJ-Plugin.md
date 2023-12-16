@@ -75,3 +75,8 @@ The following 4 steps are done by the JetBrains Team to check if a plugin can be
 - Incorrect use of change notes (dont't use notes from the plugin template).
 
 [Here](https://www.youtube.com/watch?v=4nCpkhVZsxM) is the recording of the webinar.
+
+## How to change the development IDE to the modern IntelliJ appearance
+
+1. Make sure the IntelliJ development IDE is on the newest version by navigating to Main -> About Main. Here it should say IntelliJ IDEA 2023.*.
+2. In the delevopment IDE change the setting by navigating to Main -> Settings -> checking Enable new UI. Then restart the development IDE.
