@@ -12,3 +12,4 @@ To enable Pitest to use custom listeners, one needs to follow the following step
 2. The factorys must be listed in a file  using the qualifiyed name of the factory [(pitest example)](https://github.com/hcoles/pitest/blob/master/pitest-html-report/src/main/resources/META-INF/services/org.pitest.mutationtest.MutationResultListenerFactory), so in our case it would be `com.amos.pitmutationmate.pitmutationmate.reporting.MyMutationResultListenerFactory`. The file must be named `org.pitest.mutationtest.MutationResultListenerFactory`.
 3. This file must then be packed into a JAR file
 4. The JAR file must then be located in `classpath:META-INF/services`
+5. The build script must be adapted so that the JAR file gets added
