@@ -17,6 +17,7 @@
 - [Mutation Testing](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Mutation-Testing)
 - [The Pitest Framework](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/The-Pitest-Framework)
 - [Running PITest and overwriting configurations](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Running-PITest-and-overwriting-configuration)
+- [Mutation Listener](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Pitest-Mutation-Listener)
 
 
 ### IntelliJ
