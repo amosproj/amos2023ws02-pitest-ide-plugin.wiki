@@ -74,6 +74,21 @@ The following 4 steps are done by the JetBrains Team to check if a plugin can be
 - Inappropriate plugin name (the name should be unique, short and relevant).
 - Incorrect use of change notes (dont't use notes from the plugin template).
 
+### Upload an update of the plugin
+- Adjust the version in the `build.gradle.kts` file:
+```
+version = "Write current version here"
+```
+- Adjust the version in the `plugin.xml` file and write down what changed in the current version:
+```
+<change-notes><![CDATA[
+  <p>What changed in current version</p>
+]]></change-notes>
+<version>Current Version</version>
+```
+- Go to the website of the plugin. (The Link will be provided by the JetBrains Team after publishing the plugin)
+- On the website click on "Edit". After being in edit-mode click on "Upload Update".
+- Now you can choose the newly created .zip file of the plugin and upload it.
 [Here](https://www.youtube.com/watch?v=4nCpkhVZsxM) is the recording of the webinar.
 
 ## How to change the development IDE to the modern IntelliJ appearance
