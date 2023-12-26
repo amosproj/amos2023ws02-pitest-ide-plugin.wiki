@@ -90,6 +90,7 @@ version = "Write current version here"
 - Go to the website of the plugin. (The Link will be provided by the JetBrains Team after publishing the plugin)
 - On the website click on "Edit". After being in edit-mode click on "Upload Update".
 - Now you can choose the newly created .zip file of the plugin and upload it.
+
 [Here](https://www.youtube.com/watch?v=4nCpkhVZsxM) is the recording of the webinar.
 
 ## How to change the development IDE to the modern IntelliJ appearance
