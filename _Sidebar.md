@@ -26,6 +26,7 @@
 ### General
 - [Existing Solutions](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Existing%E2%80%90Solutions)
 - [Writing Tests: JUnit](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Testing)
+- [Running project using Maven](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Running-plugin-using-Maven)
 
 </details>
 
