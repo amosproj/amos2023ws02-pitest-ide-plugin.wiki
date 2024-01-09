@@ -1,3 +1,6 @@
+# Gradle -> Maven specifics
+Gradle has a built-in plugin called [maven-publish](https://docs.gradle.org/current/userguide/publishing_maven.html) that can be used to publish artifacts to a Maven repository. By using this plugin, we can generate the necessary POM (Project Object Model) file required by Maven. This includes all the information such as dependencies, packaging type, and other metadata that Maven needs.
+
 # General information
 ## Installing maven
 [Download Maven](https://maven.apache.org/download.cgi)
@@ -88,6 +91,7 @@
   │       └── resources
   └── pom.xml
   ```
+
 [More Info](https://maven.apache.org/guides/getting-started/index.html#how-do-i-make-my-first-maven-project)
 
 ## Compiling and Testing 
@@ -127,6 +131,7 @@
   following specific naming conventions.
 
 * The build success message indicates that the JAR file and corresponding POM file have been installed in the local repository.
+
 [More Info](https://maven.apache.org/guides/getting-started/index.html#how-do-i-create-a-jar-and-install-it-in-my-local-repository)
 
 ## Using Plugins 
@@ -136,23 +141,168 @@ Customizing the Maven build in done adding or reconfiguring plugins. There are a
 [More Info](https://maven.apache.org/guides/getting-started/index.html#how-do-i-use-plugins)
 
 ## Adding Resources to JAR
+In Maven, packaging resources in a JAR file is easily achieved by adhering to the Standard Directory Layout. No changes to the existing POM file are needed for this common use case. By placing resources in the standard directory structure, specifically within the ${project.basedir}/src/main/resources directory, Maven automatically packages them in the JAR file with the same structure.
+
+For instance, adding a META-INF directory with an application.properties file in the src/main/resources directory results in the following JAR structure:
+
+```lua
+|-- META-INF
+|   |-- MANIFEST.MF
+|   `-- application.properties
+|   `-- maven
+|       `-- com.mycompany.app
+|           `-- my-app
+|               |-- pom.properties
+|               `-- pom.xml
+`-- com
+    `-- mycompany
+        `-- app
+            `-- App.class
+```
+The contents of src/main/resources can be found at the base of the JAR, and Maven-generated files such as MANIFEST.MF, pom.xml, and pom.properties are included. The latter files contribute to making each Maven artifact self-describing, allowing for easy retrieval of metadata, such as the application version, using standard Java API.
+
+To include resources in the classpath for unit tests, a similar approach is taken. Resources are placed in the src/test/resources directory. The overall project structure, in this case, would resemble:
+
+```
+
+my-app
+|-- pom.xml
+`-- src
+    |-- main
+    |   |-- java
+    |   |   `-- com
+    |   |       `-- mycompany
+    |   |           `-- app
+    |   |               `-- App.java
+    |   `-- resources
+    |       `-- META-INF
+    |           |-- application.properties
+    `-- test
+        |-- java
+        |   `-- com
+        |       `-- mycompany
+        |           `-- app
+        |               `-- AppTest.java
+        `-- resources
+            `-- test.properties
+```
+In a unit test, accessing the required resource is facilitated by using code similar to the following:
+
+```kotlin
+// Retrieve resource
+InputStream is = getClass().getResourceAsStream("/test.properties");
+
+// Do something with the resource
+...
+```
+
 [More Info](https://maven.apache.org/guides/getting-started/index.html#how-do-i-add-resources-to-my-jar)
 
-## Filtering Resource Files
-[More Info](https://maven.apache.org/guides/getting-started/index.html#how-do-i-filter-resource-files)
-
 ## Using External Dependencies
+To manage external dependencies in a Maven project, you utilize the dependencies section in the pom.xml file. Each dependency must specify its ```groupId```, ```artifactId```, ```version```, and ```scope```. The scope indicates how the project uses the dependency (e.g., compile, test, runtime). Dependencies are resolved by Maven, which searches the local repository and downloads from remote repositories when needed.
+
+Here's an example with JUnit and log4j dependencies:
+
+```xml
+<dependencies>
+    <dependency>
+        <groupId>junit</groupId>
+        <artifactId>junit</artifactId>
+        <version>4.11</version>
+        <scope>test</scope>
+    </dependency>
+    <dependency>
+        <groupId>log4j</groupId>
+        <artifactId>log4j</artifactId>
+        <version>1.2.12</version>
+        <scope>compile</scope>
+    </dependency>
+</dependencies>
+```
+
+This example illustrates how to add a log4j dependency, specifying the latest version (1.2.12). Maven automatically resolves and downloads dependencies from remote repositories, such as the default repository at https://repo.maven.apache.org/maven2/.
+
 [More Info](https://maven.apache.org/guides/getting-started/index.html#how-do-i-use-external-dependencies)
 
-## Building Multiple Projects at Once
+## Building Multiple Projects at once
+To build multiple Maven projects simultaneously follow these steps:
+* You have to use a so called parent POM. This parent POM is placed in the directory above the individual project modules. Example:
+
+  ```lua
+    +- pom.xml
+    +- proj-one
+    | +- pom.xml
+    | +- src
+    |   +- main
+    |     +- java
+    +- proj-two
+    | +- pom.xml
+    | +- src
+    |   +- main
+    |     +- kotlin
+  ```
+* Create Parent POM (pom.xml):
+
+  ```xml
+  <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.mycompany.app</groupId>
+    <artifactId>app</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+      <module>proj-one</module>
+      <module>proj-two</module>
+    </modules>
+  </project>
+  ```
+* Configure Individual Project POMs:
+
+  For proj-one/pom.xml, add a dependency on the JAR:
+
+  ```xml
+  <dependencies>
+    <dependency>
+      <groupId>com.mycompany.app</groupId>
+      <artifactId>my-app</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
+    <!-- other dependencies -->
+  </dependencies>
+  ````
+
+* For proj-two/pom.xml, include a parent element:
+
+  ```xml
+    <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+      <parent>
+        <groupId>com.mycompany.app</groupId>
+        <artifactId>app</artifactId>
+        <version>1.0-SNAPSHOT</version>
+      </parent>
+      <!-- other configurations -->
+    </project>
+
+* Build the Projects:
+
+  Execute the following command from the top-level directory:
+
+  ```
+    mvn verify
+  ```
+  This command builds both of the JARs The resulting file contains the included JARs.
+
 [More Info](https://maven.apache.org/guides/getting-started/index.html#how-do-i-build-more-than-one-project-at-once)
 
-
-
 ## Further information
+Furhter information can be found on the offical appache maven site:
+
 [More info](https://maven.apache.org/index.html)
 
 
-# Gradle -> Maven specifics
-Gradle has a built-in plugin called [maven-publish](https://docs.gradle.org/current/userguide/publishing_maven.html) that can be used to publish artifacts to a Maven repository. By using this plugin, we can generate the necessary POM (Project Object Model) file required by Maven. This includes all the information such as dependencies, packaging type, and other metadata that Maven needs.
-***
+
+
