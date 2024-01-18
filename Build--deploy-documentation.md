@@ -78,3 +78,12 @@ If the build fails, check the error messages and resolve any missing dependencie
 
 ## 5.2 Deployment Issues
 If deployment to GitHub fails, review the GitHub Actions logs for error details. Ensure that the workflow configuration is accurate and that necessary permissions are granted.
+
+## 5.3 IDE Errors
+1. If the override or the coverage-reporter plugin were changed run the gradle task `publishToMavenLocal`.
+2. File/Repair IDE (you can do this for the sandbox-ide and the one you have installed locally)
+3. File/Invalidate Caches (you can do this for the sandbox-ide and the one you have installed locally)
+4. Delete all build, .gradle and .idea folders. (Also in the projects that you open with the sandbox-ide)
+5. Delete the ~/.gradle/caches folder.
+5. Check for updates in your IDEA and install them
+6. Install the Android plugin in the sandbox-ide (for testing android projects)
