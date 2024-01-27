@@ -68,8 +68,7 @@ The following 4 steps are done by the JetBrains Team to check if a plugin can be
 ### Common Rejection Reasons
 - The Plugin's functionality is not clearly shown in the screenshots.
 - Plugin description lacking clarity. The description should be in English, with the option for other languages in subsequent chapters.
-- Compatibility issues reported by Plugin Verifier (run it locally before uploading the plugin).
-- It is also possible to run the Plugin Verifier as an github-action. The gradle task is `runPluginVerifier`
+- Compatibility issues reported by Plugin Verifier (run it locally before uploading the plugin). It is also possible to run the Plugin Verifier as an github-action. The gradle task is `runPluginVerifier`
 - The tags used are not suitable for the plugin.
 - Use of a default logo.
 - Source code is not publicly available.
