@@ -55,6 +55,7 @@ my_plugin
 ### How to upload the Plugin
 - Sign in to JetBrains Marketplace.
 - Build the plugin. Then in the user account, it can be uploaded as a .zip or .jar file.
+- It is better to upload the .zip file (which can be found in build/distributions) since it contains all the dependencies
 - A custom page can be created to add steps on how to download and use the plugin.
 
 ### How to get it approved
