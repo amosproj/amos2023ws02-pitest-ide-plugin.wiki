@@ -34,7 +34,13 @@ To be able to run the PIT MutationMate plugin, the user will have to add depende
 4. Right-Click to Access Context Menu: Right-click on the selected class/ directory/ package to open the context menu.
 5. Run Mutation Testing: In the context menu, look for the  option labeled as "Run Mutation Test".
 
+The plugin can be run in various options.
+
+### 2.2.1
+### 2.2.2
+### 2.2.3
+
 ## 2.3 Working with the results
 1. Run Mutation Testing: Follow the previously mentioned workflow to run mutation testing on a specific class using your plugin.
 2. View test results window: The plugin will open a new window displaying the test results.
-3. Colour-coded code: The plugin annotates the tested code by assigning a colour to it.
+3. Colour-coded code: The plugin annotates the tested code by assigning a color to it.
