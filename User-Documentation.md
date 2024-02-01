@@ -25,7 +25,7 @@ The plugin can be downloaded from the [JetBrains Marketplace](https://plugins.je
 ### 2.1.1 Adding plugin dependencies
 To be able to run the PIT MutationMate plugin, the user will have to add dependencies within the receiving project. To do so, follow these steps:
 1. Locate the file build.gradle.kts in your project and open it.
-2. Within the file look for "plugins" and add the following line: 
+2. Within the file look for "plugins" and add the following line: *TODO*
 
 ## 2.2 Running the plugin
 1. Open Project in IntelliJ IDEA: Launch IntelliJ IDEA with the plugin installed and open the project where you want to run the mutation testing.
