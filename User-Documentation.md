@@ -36,9 +36,13 @@ To be able to run the PIT MutationMate plugin, the user will have to add depende
 
 The plugin can be run in various options.
 
-### 2.2.1
-### 2.2.2
-### 2.2.3
+### 2.2.1 From the Context Menu
+
+To start a PiTest run from the Context menu either right-click within an open file, on a class in the file-tree or a folder in the file-tree. If the right-click was performed somewhere, where a PiTest run can be performed the the option "Run PIT MutationMate" will be presented. Click this to start a PiTest run for the underlying classes. 
+![Screenshot 2024-02-02 at 12 12 35](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/9a2558b7-6fec-451f-a7b2-83e3768c831a)
+
+### 2.2.2 From the Gutter
+### 2.2.3 
 
 ## 2.3 Working with the results
 1. Run Mutation Testing: Follow the previously mentioned workflow to run mutation testing on a specific class using your plugin.
