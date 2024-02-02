@@ -42,6 +42,10 @@ To start a PiTest run from the Context menu either right-click within an open fi
 ![Screenshot 2024-02-02 at 12 12 35](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/9a2558b7-6fec-451f-a7b2-83e3768c831a)
 
 ### 2.2.2 From the Gutter
+
+To start a PiTest run from the Gutter, navigate to a class that supports PiTest. In the Gutter, next to the desired class a PIT MutationMate Run icon will appear. Click this to start a PiTest run for the specified class.
+![Screenshot 2024-02-02 at 12 20 14](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/a05e79fc-670c-4384-a286-ea17d3dd1b84)
+
 ### 2.2.3 
 
 ## 2.3 Working with the results
