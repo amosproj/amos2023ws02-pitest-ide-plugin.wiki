@@ -28,12 +28,6 @@ To be able to run the PIT MutationMate plugin, the user will have to add depende
 2. Within the file look for "plugins" and add the following line: *TODO*
 
 ## 2.2 Running the plugin
-1. Open Project in IntelliJ IDEA: Launch IntelliJ IDEA with the plugin installed and open the project where you want to run the mutation testing.
-2. Locate the Class in Project Explorer: In the Project Explorer or Project tool window, navigate to the package or directory or class you want to test.
-3. Select the Class/ Directory/ Package: Select the specific class you want to test by clicking on it in the project tree view.
-4. Right-Click to Access Context Menu: Right-click on the selected class/ directory/ package to open the context menu.
-5. Run Mutation Testing: In the context menu, look for the  option labeled as "Run Mutation Test".
-
 The plugin can be run in various options.
 
 ### 2.2.1 From the Context Menu
@@ -46,9 +40,8 @@ To start a PiTest run from the Context menu either right-click within an open fi
 To start a PiTest run from the Gutter, navigate to a class that supports PiTest. In the Gutter, next to the desired class a PIT MutationMate Run icon will appear. Click this to start a PiTest run for the specified class.
 ![Screenshot 2024-02-02 at 12 20 14](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/a05e79fc-670c-4384-a286-ea17d3dd1b84)
 
-### 2.2.3 
-
 ## 2.3 Working with the results
 1. Run Mutation Testing: Follow the previously mentioned workflow to run mutation testing on a specific class using your plugin.
 2. View test results window: The plugin will open a new window displaying the test results.
 3. Colour-coded code: The plugin annotates the tested code by assigning a color to it.
+
