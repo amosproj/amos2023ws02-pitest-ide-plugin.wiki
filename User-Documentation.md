@@ -1,7 +1,10 @@
 * [1. Introduction](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#1-introduction)    
 * [2. Workflow](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#2-workflow)
     * [2.1. Obtaining the plugin](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#21-obtaining-the-plugin)
+        * [2.1.1 Adding plugin dependencies] (https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#211-adding-plugin-dependencies)
     * [2.2. Running the plugin](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#22-running-the-plugin)
+        * [2.2.1 From the Context Menu] (https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#221-from-the-context-menu)
+        * [2.2.2 From the Gutter] (https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#221-from-the-gutter)
     * [2.3. Working with the results](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#23-working-with-the-results)
 # 1 Introduction
 
