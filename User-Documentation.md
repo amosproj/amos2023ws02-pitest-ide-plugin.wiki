@@ -41,7 +41,17 @@ To start a PiTest run from the Gutter, navigate to a class that supports PiTest.
 ![Screenshot 2024-02-02 at 12 20 14](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/a05e79fc-670c-4384-a286-ea17d3dd1b84)
 
 ## 2.3 Working with the results
-1. Run Mutation Testing: Follow the previously mentioned workflow to run mutation testing on a specific class using your plugin.
-2. View test results window: The plugin will open a new window displaying the test results.
-3. Colour-coded code: The plugin annotates the tested code by assigning a color to it.
+Run Mutation Testing: Follow the previously mentioned workflow to run mutation testing on a specific class using your plugin. The results will be viewable in the following ways.
+
+### 2.3.1 Editor
+
+Within the file-editor PITMutationMate results will be shown in the gutter as color-bars. The possible colors are A, B, C, D representing A, B, C, D respectively. 
+
+### 2.3.2 Results Window
+
+To get a more detailed view of the results, users can inspect the results in a dedicated results-window containing the panels "Reports" and "Package Breakdown".
+
+The panel "Reports" contains a breakdown of the 5 most recent PiTest class results followed by a summary of the complete PiTest run for the whole project. Here the user can view ... for each of the 5 classes and for the project as a whole.
+
+The panel "Package Breakdown" 
 
