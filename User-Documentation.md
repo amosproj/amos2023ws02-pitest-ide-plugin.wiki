@@ -6,6 +6,8 @@
         * [2.2.1. From the Context Menu](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#221-from-the-context-menu)
         * [2.2.2. From the Gutter](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#221-from-the-gutter)
     * [2.3. Working with the results](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#23-working-with-the-results)
+        * [2.3.1. Editor](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#231-editor)
+        * [2.3.2. Results Window](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/User-Documentation#232-results-window)
 # 1 Introduction
 
 What's Mutation Testing?
