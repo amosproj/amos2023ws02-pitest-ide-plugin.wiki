@@ -101,6 +101,6 @@ Oberson Brianne
 Dargel Olivia  
 
 ## 6.1 Roles and Responsibilities
-Product owners: Erben Emanuel, Nützel Felix
-Software Developers: Heimbs Lennart, Böhm Luca, Malliaros Nikolaos, Herzig Tim Niklas, Fogarty Liam, Oberson Brianne
-Scrum Master: Dargel Olivia
+Product owners: Erben Emanuel, Nützel Felix  
+Software Developers: Heimbs Lennart, Böhm Luca, Malliaros Nikolaos, Herzig Tim Niklas, Fogarty Liam, Oberson Brianne  
+Scrum Master: Dargel Olivia  
