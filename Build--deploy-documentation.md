@@ -47,11 +47,11 @@ cd amos2023ws02-pitest-ide-plugin/pitmutationmate
 
 Please check JetBrains [Publishing a Plugin﻿](https://plugins.jetbrains.com/docs/intellij/publishing-plugin.html) documentation for more information and other ways of publishing the plugin. 
 
-## 4.2 Publishing the companion Gradle plugin
-Our IntelliJ plugin relies on a Gradle plugin which is also part of this project and can be found in `amos2023ws02-pitest-ide-plugin/pitmutationmate-override-plugin`. To publish this Gradle plugin, you will need a key and secret, which can be found in the this project's Gradle account. Account information can be requested from the members of the team. Once these have been retrieved, the Gradle plugin can be published via the gradle task:
+## 4.2 Publishing the companion Gradle plugins
+Our IntelliJ plugin relies on two Gradle plugins which are also part of this project and can be found in `amos2023ws02-pitest-ide-plugin/pitmutationmate-override-plugin` and `amos2023ws02-pitest-ide-plugin/coverage-reporter`. To publish these Gradle plugins, you will need a key and secret, which can be found in the the project's Gradle account. Account information can be requested from the members of the team. Once these have been retrieved, the Gradle plugin can be published via the gradle task:
 
 ```bash
-cd amos2023ws02-pitest-ide-plugin/pitmutationmate-override-plugin
+cd <gradle plugin directory>
 ./gradlew publishPlugins -Pgradle.publish.key=<key> -Pgradle.publish.secret=<secret>
 ```
 
