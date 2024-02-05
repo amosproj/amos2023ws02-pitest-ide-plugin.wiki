@@ -27,10 +27,18 @@ The plugin can be downloaded from the [JetBrains Marketplace](https://plugins.je
 6. Review Permissions (if any): If the plugin requires certain permissions, carefully review them and click "Accept" if you agree.
 7. Restart IntelliJ IDEA: After the installation is complete, you'll likely be prompted to restart IntelliJ IDEA. Save any open work and restart the IDE.
 
-### 2.1.1 Adding plugin dependencies
-To be able to run the PIT MutationMate plugin, the user will have to add dependencies within the receiving project. To do so, follow these steps:
-1. Locate the file build.gradle.kts in your project and open it.
-2. Within the file look for "plugins" and add the following line: id "io.github.amos-pitmutationmate.pitmutationmate.override" version "1.3"
+### 2.1.1 Adding the companion plugin
+To be able to use the PIT MutationMate plugin effectively, the user will have to add a separate Gradle plugin within the receiving project.
+To do so, follow these steps:
+1. Locate the projects build file (typically `build.gradle` or `build.gradle.kts`) in your project and open it.
+2. Within the file look for the "plugins" section and add the following line:
+
+```groovy
+id "io.github.amos-pitmutationmate.pitmutationmate.override" version "1.3"  // for a `build.gradle` file
+id("io.github.amos-pitmutationmate.pitmutationmate.override") version "1.3" // for a `build.gradle.kts` file
+```
+
+You can find more information on how to add it to your project [on it's gradle repository page](https://plugins.gradle.org/plugin/io.github.amos-pitmutationmate.pitmutationmate.override)
 
 ## 2.2 Running the plugin
 The plugin can be run in various options.
