@@ -54,11 +54,23 @@ Run Mutation Testing: Follow the previously mentioned workflow to run mutation t
 
 Within the file-editor PITMutationMate results will be shown in the gutter as color-bars. The possible colors are A, B, C, D representing A, B, C, D respectively. 
 
+![Screenshot 2024-02-05 at 14 15 05](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/f0ef6281-48d0-47b0-a56c-9ed3e985b14b)
+
 ### 2.3.2 Results Window
 
-To get a more detailed view of the results, users can inspect the results in a dedicated results-window containing the panels "Reports" and "Package Breakdown".
+To get a more detailed view of the results, users can inspect the results in a dedicated results-window containing the panels "Reports", "Package Breakdown" and "Historical Data".
 
-The panel "Reports" contains a breakdown of the 5 most recent PiTest class results followed by a summary of the complete PiTest run for the whole project. Here the user can view ... for each of the 5 classes and for the project as a whole.
+The panel "Reports" contains a breakdown of the 5 most recent PiTest class results followed by a summary of the complete PiTest run for the whole project. Here the user can view the line and mutation coverage as well as the overall test strength for each of the 5 classes and for the project as a whole.
 
-The panel "Package Breakdown" 
+![Screenshot 2024-02-05 at 14 16 43](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/141df758-a0cc-4503-b8a9-aa20a58ec794)
+
+The panel "Package Breakdown" presents the same information in the same tree structure found in the file-tree in the IDE.
+
+![Screenshot 2024-02-05 at 14 17 02](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/46de2960-25ca-4320-bf23-0264e563334a)
+
+The panel "Historical Data" shows information about all executed runs.
+
+![Screenshot 2024-02-05 at 14 17 31](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/01a6194d-c44c-4706-96ff-70e989414bd5)
+
+
 
