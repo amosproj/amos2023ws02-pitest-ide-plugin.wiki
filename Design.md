@@ -17,18 +17,10 @@ Our plugin then parses the generated report to show line coverage, mutation cove
 # Code Components Diagram
 ![Design Documentation AMOS](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/82512957/bb355d7b-9ed3-4bea-9cc9-914c384ab4b9)
 
+The TestConfigurator allows users to configure and manage mutation test runs in the editor. 
+Our plugin configures the test runs by running a Gradle task. This task triggers the Override plugin, which overwrites certain parts of the task and then triggers a new pitest run.  
+The coverage reporter plugin is triggered by pitest when it finishes. It now generates the xml files used later in the plugin.  
+The executor now gets feedback from the UPD server that pitest is finished. It now triggers the XML parser.  
+The XML parser extracts the necessary information, saves it for further processing and triggers the visualisation.  
 
-
-
-The TestConfigurator provides users in the editor with the ability to configure and manage mutation test runs. 
-Our plugin will configure the test runs by editing the corresponding Gradle build file.
-The GradleConnector class enables us to establish a connection with Gradle, allowing us to execute the Gradle-Task "pitest".
-This execution will generate an XML report containing the results of the mutation tests.
-Our XMLParser will extract the necessary information and store it for further processing.
-
-The results will be presented in the ToolsWindow as red and green bars.
-Additionally, we will print the results on the command line.
-
-
-When a user hovers over a specific code line in the editor, the results for that line will be displayed.
-
+The results are now presented in the tool window.
