@@ -39,6 +39,7 @@ Our product vision is to introduce an IntelliJ IDE plugin that not only presents
 
 ## 4.1 Definitions, Acronyms and Abbreviations
 PITest: [PIT mutation testing](https://pitest.org/)
+IDE: The [Intellij IDEA IDE](https://www.jetbrains.com/de-de/idea/)
 
 ## 4.2 Architecture Overview
 
