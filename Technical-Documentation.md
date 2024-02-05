@@ -85,15 +85,15 @@ Plugin dependencies: The developed plugin will have the following dependencies:
 
 # 6. Team Members
 
-Erben Emanuel
-Nützel Felix
-Heimbs Lennart
-Böhm Luca
-Malliaros Nikolaos
-Herzig Tim Niklas
-Fogarty Liam
-Oberson Brianne
-Dargel Olivia
+Erben Emanuel  
+Nützel Felix  
+Heimbs Lennart  
+Böhm Luca  
+Malliaros Nikolaos  
+Herzig Tim Niklas  
+Fogarty Liam  
+Oberson Brianne  
+Dargel Olivia  
 
 ## 6.1 Roles and Responsibilities
 Product owners: Erben Emanuel, Nützel Felix
