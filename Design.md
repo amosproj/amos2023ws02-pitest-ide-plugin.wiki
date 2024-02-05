@@ -1,5 +1,5 @@
 # Runtime Components Diagram
-![runtime-diagram_final drawio](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/62472091/cf7937c5-211a-4705-a5ad-3a18bbeed59f)
+![Runtime Component Diagram](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/82512957/81b6b776-aaad-4350-ba4e-11a5f1d98bff)
 
 
 After installing our plugin, users gain the capability to configure mutation tests.
@@ -26,3 +26,4 @@ Our XMLParser will extract the necessary information and store it for further pr
 The results will be presented in the ToolsWindow as red and green bars.
 Additionally, we will print the results on the command line.
 When a user hovers over a specific code line in the editor, the results for that line will be displayed.
+
