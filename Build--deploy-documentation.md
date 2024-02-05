@@ -51,17 +51,33 @@ cd amos2023ws02-pitest-ide-plugin/pitmutationmate
 ./gradlew test
 ```
 
-# 4. Deploying/Publishing the plugin to the [JetBrains Marketplace](https://plugins.jetbrains.com/)
+# 4. Deploying/Publishing the plugin to the JetBrains Marketplace
 
+To deploy the plugin to the JetBrains Marketplace, you need to supply the Personal Access Token, which you can find on this project's JetBrains account. The account details can be requested from the members of the project. Once you have the token, set the following environment variable:
+```bash
+export PUBLISH_TOKEN=<your_token>
+```
+and publish the plugin via the gradle task:
+```bash
+cd amos2023ws02-pitest-ide-plugin/pitmutationmate
+./gradlew publishPlugin
+```
+
+Please check JetBrains [Publishing a Plugin﻿](https://plugins.jetbrains.com/docs/intellij/publishing-plugin.html) documentation for other ways of publishing the plugin. 
+
+## 4.1 Publishing the companion Gradle plugin
+Our IntelliJ plugin relies on a Gradle plugin which is also part of this project and can be found in `amos2023ws02-pitest-ide-plugin/pitmutationmate-override-plugin`. To publish this Gradle plugin, you will need a key and secret, which can be found in the this project's Gradle account. Account information can be requested from the members of the team. Once these have been retrieved, the Gradle plugin can be published via the gradle task:
+
+```bash
+cd amos2023ws02-pitest-ide-plugin/pitmutationmate-override-plugin
+./gradlew publishPlugins -Pgradle.publish.key=<key> -Pgradle.publish.secret=<secret>
+```
 
 # 5. Troubleshooting
 ## 5.1 Build Issues
 If the build fails, check the error messages and resolve any missing dependencies or configuration issues.
 
-## 5.2 Deployment Issues
-If deployment to GitHub fails, review the GitHub Actions logs for error details. Ensure that the workflow configuration is accurate and that necessary permissions are granted.
-
-## 5.3 IDE Errors
+## 5.2 IDE Errors
 1. If the override or the coverage-reporter plugin were changed run the gradle task `publishToMavenLocal`.
 2. File/Repair IDE (you can do this for the sandbox-ide and the one you have installed locally)
 3. File/Invalidate Caches (you can do this for the sandbox-ide and the one you have installed locally)
