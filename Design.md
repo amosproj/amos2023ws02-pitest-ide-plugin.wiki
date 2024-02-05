@@ -15,7 +15,7 @@ This PItest run then triggers the third plugin, the coverage reporter, which gen
 Our plugin then parses the generated report to show line coverage, mutation coverage and test strength. Passed tests are highlighted in green, while failed tests are highlighted in red. In addition, mutation test results for each line of code are presented as inline annotations.
 
 # Code Components Diagram
-![code-diagram_final](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/62472091/9325b43f-11b0-410f-ace9-354238a42685)
+![Code Component Diagram](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/82512957/581e4c28-a280-4a5d-9629-1506cc8ed4b3)
 
 
 The TestConfigurator provides users in the editor with the ability to configure and manage mutation test runs. 
@@ -26,5 +26,7 @@ Our XMLParser will extract the necessary information and store it for further pr
 
 The results will be presented in the ToolsWindow as red and green bars.
 Additionally, we will print the results on the command line.
+
+
 When a user hovers over a specific code line in the editor, the results for that line will be displayed.
 
