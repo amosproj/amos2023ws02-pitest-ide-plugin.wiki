@@ -15,7 +15,8 @@ This PItest run then triggers the third plugin, the coverage reporter, which gen
 Our plugin then parses the generated report to show line coverage, mutation coverage and test strength. Passed tests are highlighted in green, while failed tests are highlighted in red. In addition, mutation test results for each line of code are presented as inline annotations.
 
 # Code Components Diagram
-![Design Documentation AMOS](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/82512957/bb355d7b-9ed3-4bea-9cc9-914c384ab4b9)
+![Code Component Diagram](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/82512957/3dcb4a13-f0af-4eaa-ba72-b6b230a58b98)
+
 
 The TestConfigurator allows users to configure and manage mutation test runs in the editor. 
 Our plugin configures the test runs by running a Gradle task. This task triggers the Override plugin, which overwrites certain parts of the task and then triggers a new pitest run.  
