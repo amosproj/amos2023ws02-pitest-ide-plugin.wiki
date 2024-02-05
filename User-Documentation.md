@@ -60,7 +60,7 @@ Run Mutation Testing: Follow the previously mentioned workflow to run mutation t
 
 ### 2.3.1 Editor
 
-Within the file-editor PITMutationMate results will be shown in the gutter as color-bars. The possible colors correspond with the PiTest colors found in a standard PiTest run, and give the user information about the coverage on a line-specific level. 
+Within the file-editor PITMutationMate results will be shown in the gutter as color-bars. The possible colors correspond with the PiTest colors found in a standard PiTest run, and give the user information about the coverage on a line-specific level. These annotations can be removed through the context menu in the editor or by clicking on the gutter.
 
 ![Screenshot 2024-02-05 at 14 15 05](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/34509551/f0ef6281-48d0-47b0-a56c-9ed3e985b14b)
 
