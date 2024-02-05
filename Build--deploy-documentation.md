@@ -20,10 +20,10 @@
 # 1. Introduction
 
 ## 1.1 Purpose
-This document provides step-by-step instructions for building and deploying a Java-based project using Gradle as a build tool and GitHub as the deployment system.
+This document provides step-by-step instructions for building and deploying/publishing our Kotlin based IntelliJ plugin using Gradle as a build tool.
 
 ## 1.2 Scope
-The scope of this document covers the entire process from cloning the repository to deploying the project to GitHub.
+The scope of this document covers the entire process from cloning the repository to publishing the plugin to the marketplace.
 
 # 2. Prerequisites
 
@@ -32,45 +32,27 @@ Ensure the following software is installed on your machine:
 
 - [Java JDK](https://www.oracle.com/java/technologies/javase-downloads.html)
 - [Gradle](https://gradle.org/install/)
-- [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-
-## 2.2 GitHub Repository
-Create a GitHub repository for your project and obtain the repository URL.
 
 # 3. Build Process
 
 ## 3.1 Clone Repository
 ```bash
 git clone <repository-url>
-cd <project-directory>
+cd amos2023ws02-pitest-ide-plugin/pitmutationmate
 ```
 
 ## 3.2 Gradle Build
 ```bash
-gradle clean build
+./gradlew build
 ```
 
 ## 3.3 Run Tests
 ```bash
-gradle test
+./gradlew test
 ```
 
-## 3.4 Create JAR File
-```bash
-gradle jar
-```
-The JAR file will be located in build/libs/.
+# 4. Deploying/Publishing the plugin to the [JetBrains Marketplace](https://plugins.jetbrains.com/)
 
-# 4. Deployment to GitHub
-
-## 4.1 GitHub Actions
-Set up GitHub Actions by creating a .github/workflows/build.yml file. 
-
-## 4.2 Workflow Configuration
-Edit the workflow configuration file according to your project's needs. 
-
-## 4.3 Deployment Triggers
-GitHub Actions will trigger the workflow on every specified action. Adjust triggers in the workflow file to suit your requirements.
 
 # 5. Troubleshooting
 ## 5.1 Build Issues
