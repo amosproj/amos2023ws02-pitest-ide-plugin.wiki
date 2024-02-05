@@ -1,22 +1,3 @@
-* [1. Introduction](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#1-introduction)
-    * [1.1. Purpose](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#11-purpose)  
-    * [1.2. Scope](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#12-scope)
-* [2. Prerequisites](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#2-prerequisites)
-    * [2.1. Software Dependencies](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#21-software-dependencies)  
-    * [2.2. GitHub Repository](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#22-github-repository)
-* [3. Build Process](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#3-build-process)
-    * [3.1. Clone Repository](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#31-clone-repository)  
-    * [3.2. Gradle Build](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#32-gradle-build)  
-    * [3.3. Run Tests](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#33-run-tests)  
-    * [3.4. Create JAR File](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#34-create-jar-file)
-* [4. Deploy/Publish](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#4-Deploy/Publish)
-    * [4.1. GitHub Actions](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#41-github-actions)  
-    * [4.2. Workflow Configuration](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#42-workflow-configuration)  
-    * [4.3. Deployment Triggers](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#43-deployment-triggers)
-* [5. Troubleshooting](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#5-troubleshooting)
-    * [5.1. Build Issues](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#51-build-issues)  
-    * [5.2. Deployment Issues](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/wiki/Build--deploy-documentation#52-deployment-issues)
-
 # 1. Introduction
 
 ## 1.1 Purpose
