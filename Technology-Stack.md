@@ -9,4 +9,4 @@ Programming Language: Kotlin. Java can be used if strictly necessary for certain
 - **JUnit:** as a test framework
 - **Frontend:** The UI for the plugin will be developed using Swing or JavaFX
 - **Plugin dependencies:** The developed plugin will have the following dependencies:
-  - **[GradleConnector](https://docs.gradle.org/current/javadoc/org/gradle/tooling/GradleConnector.html):** Allows the plugin to run a gradle task, which in turn will execute the pitest mutation testing. Alternatively [Maven Invoker API](https://maven.apache.org/shared/maven-invoker/usage.html) if maven is used as a build system.
+  - **[Pitmutationmate-Override-Plugin](https://plugins.gradle.org/plugin/io.github.amos-pitmutationmate.pitmutationmate.override):** Allows the plugin to run a gradle task, which in turn will execute the pitest mutation testing.
