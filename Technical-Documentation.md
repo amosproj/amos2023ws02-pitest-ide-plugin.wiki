@@ -61,7 +61,6 @@ Our plugin then parses the generated report to show line coverage, mutation cove
 
 
 ### 4.2.2 Code Components
-# Code Components Diagram
 ![Code Component Diagram](https://github.com/amosproj/amos2023ws02-pitest-ide-plugin/assets/82512957/3dcb4a13-f0af-4eaa-ba72-b6b230a58b98)
 
 The TestConfigurator allows users to configure and manage mutation test runs in the editor. 
