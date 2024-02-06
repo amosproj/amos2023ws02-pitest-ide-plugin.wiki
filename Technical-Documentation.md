@@ -65,9 +65,9 @@ Our plugin then parses the generated report to show line coverage, mutation cove
 
 The TestConfigurator allows users to configure and manage mutation test runs in the editor. 
 
-Our plugin configures the test runs by running a Gradle task. This task triggers the Override plugin, which overwrites certain parts of the task and then triggers a new pitest run.  
+Our plugin configures the test runs by running a Gradle task trough the executor . This task triggers the Override plugin, which overwrites certain parts of the task and then triggers a new pitest run.  
 The coverage reporter plugin is triggered by pitest when it finishes. It now generates the xml files used later in the plugin.  
-The executor now gets feedback from the UPD server that pitest is finished. It now triggers the XML parser.  
+The executor listens for the execution of the task its triggered previously. If so, it now triggers the XML parser.  
 The XML parser extracts the necessary information, saves it for further processing and triggers the visualisation.  
 
 The results are now presented in the tool window.
