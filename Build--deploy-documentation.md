@@ -62,7 +62,7 @@ cd pitmutationmate-override-plugin
 
 Please check Gradle's [Publishing Plugins](https://docs.gradle.org/current/userguide/publishing_gradle_plugins.html) documentation for more information.
 
-### Publishing the PITest dependency
+### 4.2.2 Publishing the PITest dependency
 The PITest dependency `coverage-reporter` can be found in `/coverage-reporter`.
 
 To publish it you will need a username and a password, which can be found in the the project's Sonatype account.
